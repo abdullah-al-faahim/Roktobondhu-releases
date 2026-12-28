@@ -209,3 +209,13 @@ No. Roktobondhu is for voluntary donation only. Requests that mention money are 
 <sub>Found a problem or have an idea? <a href="https://github.com/abdullah-al-faahim/Roktobondhu-releases/issues">Open an issue</a>.</sub>
 
 </div>
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdullah-al-faahim%2FRoktobondhu-releases&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/Roktobondhu-releases&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/Roktobondhu-releases&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdullah-al-faahim/Roktobondhu-releases&type=date&legend=top-left" />
+ </picture>
+</a>
